@@ -20,10 +20,6 @@ I built React interfaces for configuring and monitoring e-commerce pipelines, co
 **MyHomeWith · Conversational AI for real estate**  
 On contract, I built the conversational assistant, persistent memory, authentication and backend APIs that carry a buyer's requirements from chat to an agent. Built with Next.js, FastAPI, PostgreSQL and OpenAI.
 
-## Public code
-
-[ai-infinity](https://github.com/Usama-dev182/ai-infinity): a Next.js and TypeScript site comparing six AI reference architectures, with a booking flow and Playwright tests.
-
 ## Contact
 
 I'm open to full-time senior frontend roles, remote or with relocation.
