@@ -1,125 +1,26 @@
-# 👋 Hi, I'm Usama Ali
+# Usama Ali · Full-stack AI engineer
 
-## AI Product Engineer — Full-Stack & Applied AI
+I build SaaS products, AI assistants and workflow automations for founders and product teams. My work connects the interface people use with the APIs, data and business rules behind it.
 
-I build **production-grade SaaS platforms, AI-powered applications, dashboards, and data-driven web products** using React, Next.js, TypeScript, Python, and modern engineering practices.
+[Watch a 57-second demo](https://www.youtube.com/watch?v=Hxdui9lQL24) · [Discuss a project on Upwork](https://www.upwork.com/freelancers/aisaasdeveloper)
 
-With **5+ years of experience shipping applications used by real businesses**, I specialize in building scalable frontend architectures, integrating AI capabilities into real products, and developing reliable systems that solve business problems.
+## Selected engineering work
 
-📍 Lahore, Pakistan  
-🔗 LinkedIn: https://www.linkedin.com/in/info-usama-ali/
+**MyHomeWith · Real estate lead handoff**  
+A sales rep needs the context behind an inquiry. I built the conversational assistant, persistent memory, authentication and backend APIs that carry a buyer’s requirements from chat to the sales team. Built with Next.js, FastAPI, PostgreSQL and OpenAI.
 
----
+**Emily AI · Chat and reporting inside SaaS**  
+I contributed to an assistant inside a multi-tenant event management platform. Users can revisit a conversation, see answers as they stream and generate reports from the same workspace. The video shows recreated screens with sample data.
 
-## 🚀 What I've Shipped
+**Daspire · Data pipeline dashboard**  
+I built React interfaces for configuring and monitoring e-commerce pipelines, connected REST APIs and created reusable analytics components with Redux Toolkit and Material UI.
 
----
+## Public work
 
-### 🚀 eBrainX Solutions — Multi-Tenant Event Management SaaS
+[AI Infinity Labs](https://github.com/Usama-dev182/ai-infinity) — Next.js site with six AI reference architectures and a discovery call booking flow.
 
-Enterprise event management platform supporting complete event operations from setup to live execution.
+## Working together
 
-Contributions:
-- Designed scalable frontend architecture
-- Built complex SaaS workflows
-- Developed dashboards and reporting interfaces
-- Integrated production AI assistant features
-- Implemented automated testing with Playwright
+Send me a workflow on [Upwork](https://www.upwork.com/freelancers/aisaasdeveloper). What starts it, which tools are involved, and where does your team still step in manually?
 
-**Tech:** React · TypeScript · Next.js · AI Integration · Playwright
-
----
-
-### 📊 Daspire — E-commerce Data Pipeline Platform
-
-A SaaS dashboard for configuring and monitoring e-commerce data pipelines.
-
-Contributions:
-- Built data-heavy admin interfaces
-- Developed analytics dashboards
-- Integrated REST APIs
-- Created reusable UI components
-- Improved workflow consistency and maintainability
-
-**Tech:** React · Redux Toolkit · Material UI · REST APIs · Data Visualization
-
----
-
-### 🤝 Cohere — SaaS Collaboration Platform
-
-A collaboration platform supporting online services, virtual events, and real-time communication.
-
-Contributions:
-- Built reusable React components
-- Developed product modules
-- Implemented responsive user experiences
-- Worked with API-driven workflows
-
-**Tech:** React · Redux Toolkit · Material UI · SCSS
-
----
-
-## 🏗️ Currently Building
-
-### Sofa Ops Tool — Internal Operations Platform
-
-An internal operations platform for a manufacturing business, focused on expanding full-stack and AI engineering capabilities.
-
-Current focus:
-- Python/FastAPI backend services
-- PostgreSQL database design
-- Docker-based deployment
-- AI-powered workflows
-- RAG-based features
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-React.js · Next.js · TypeScript · JavaScript · Redux Toolkit · Zustand · TanStack Query · Tailwind CSS · Material UI
-
-### Backend
-Python · FastAPI · Node.js · PostgreSQL · Supabase · REST APIs
-
-### AI Engineering
-OpenAI API · Claude API · LLM Integrations · AI Assistants · RAG · Streaming Responses · Agentic Workflows
-
-### Testing & Engineering
-Playwright · Jest · Docker · CI/CD · Git · Performance Optimization
-
----
-
-## 🎯 What I Focus On
-
-I specialize in building software where **frontend engineering, backend systems, and AI come together**.
-
-My focus areas:
-
-- Production AI features, not demos
-- Scalable SaaS architectures
-- Intelligent workflows and automation
-- Modern React/Next.js applications
-- Data-driven dashboards and internal tools
-- Clean, maintainable engineering practices
-
-Currently exploring deeper AI engineering concepts including:
-- Agentic systems
-- Retrieval-Augmented Generation (RAG)
-- LLM-powered applications
-- AI-native software development
-
----
-
-## 📫 Let's Connect
-
-I'm open to collaborating on:
-
-- AI-powered SaaS products
-- React/Next.js applications
-- Dashboard and internal tools
-- Full-stack product development
-- AI integrations
-
-Feel free to connect with me on LinkedIn:
-https://www.linkedin.com/in/info-usama-ali/
+[LinkedIn](https://www.linkedin.com/in/info-usama-ali/) · [YouTube](https://www.youtube.com/@UsamaAliBuilds)
