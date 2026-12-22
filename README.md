@@ -1,6 +1,6 @@
-# Usama Ali · Senior Frontend Engineer
+# Usama Ali · Senior Software Engineer (Frontend Engineer)
 
-I build SaaS products with React, Next.js and TypeScript. My work covers frontend architecture, API-driven workflows, Playwright testing and streaming AI interfaces.
+I build SaaS products with React, Next.js, FastApi, Python, OpenAI and TypeScript. My work covers frontend architecture, API-driven workflows, Playwright testing and streaming AI interfaces.
 
 **Core stack:** React, Next.js, TypeScript, Redux Toolkit, TanStack Query, Zustand, Tailwind CSS, Material UI, Playwright
 
