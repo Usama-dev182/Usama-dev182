@@ -1,4 +1,4 @@
-# Usama Ali · Senior Software Engineer (Frontend Engineer)
+# Usama Ali ·  Software Engineer
 
 I build SaaS products with React, Next.js, FastApi, Python, OpenAI and TypeScript. My work covers frontend architecture, API-driven workflows, Playwright testing and streaming AI interfaces.
 
