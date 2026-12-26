@@ -22,6 +22,6 @@ On contract, I built the conversational assistant, persistent memory, authentica
 
 ## Contact
 
-I'm open to full-time senior frontend roles, remote or with relocation.
+I'm open to full-time senior full stack ai engineer, frontend roles, remote or with relocation.
 
 [LinkedIn](https://www.linkedin.com/in/info-usama-ali/) · [YouTube](https://www.youtube.com/@UsamaAliBuilds)
